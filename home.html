@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="shortcut icon" href="images.1/mvm.ico" type="image/x-icon">
+    <title>MVM</title>
+</head>
+<body class="background-container">
+      <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-transparent"><!--NAVBAR-->
+    <div class="container-fluid">
+    <a href=""><img src="images.1/logo.jpg" width="50px" height="50"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="">Início</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="">Produtos</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link" aria-disabled="true" href="#formulario">Contato</a>
+          </li>
+        </ul>
+       <button id="botao">
+<a href="https://wa.me/5511974419916" target="_blank" class="btn btn-success d-flex align-items-center gap-2 rounded-pill px-4 py-2">
+  <i class="bi bi-whatsapp fs-4"></i>
+  <span>Solicite um Orçamento</span>
+</a>
+</button>
+      </div>
+    </div>
+  </nav><br>
+ <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel"><!--Carrossel-->
+  <div class="carousel-inner">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <center><img src="images.1/Foto-AWB.png" class="d-block  w-50" alt="Foto-AWB"></center>
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Envelope Plástico Awb</h5>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <center><img src="images.1/Foto-Coex.png" class="d-block w-50" alt="Foto-Coex"></center>
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Envelope Plástico Coex</h5>
+      </div>
+    </div>
+    <div class="carousel-item">
+     <center><img src="images.1/Foto-Eco.png" class="d-block w-50" alt="Foto-Eco"></center>
+     <div class="carousel-caption d-none d-md-block">
+        <h5>Envelopes Plástico Eco</h5>
+      </div>
+    </div>
+    <div class="carousel-item">
+     <center><img src="images.1/Foto-Bolha.png" class="d-block w-50" alt="Foto-Bolha"></center>
+     <div class="carousel-caption d-none d-md-block">
+        <h5>Plástico Bolha</h5>
+      </div>
+    </div>
+  </div>
+   <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<div class="container">
+
+    <!-- Lado esquerdo -->
+    <div class="left">
+        <h1>Faça seu pedido<br>hoje mesmo!</h1>
+        <p>Preencha o formulário e faça seu orçamento.</p>
+
+        <a href="https://wa.me/5511974419916" class="btn-whats">💬 Solicite um Orçamento</a>
+
+        <div class="info">
+            <div class="item">
+                <span class="icon">📞</span>
+                <div>
+                    <h6>Ligue agora!</h6>
+                    <p>(11) 97441-9916</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <span class="icon">📱</span>
+                <div>
+                    <h6>Whatsapp</h6>
+                    <p>(11) 97441-9916</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <span class="icon">✉️</span>
+                <div>
+                    <h6>E-mail</h6>
+                    <p>mvmvariedadesvendas1@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  <form class="formulario" id="formulario">
+    <input type="text" placeholder="Nome*" required>
+    <input type="email" placeholder="E-mail*" required>
+    <input type="tel" placeholder="Telefone ou celular*" required>
+    <select required>
+        <option value="" disabled selected>Selecione uma opção*</option>
+        <option value="orcamento">Envelope Awb</option>
+        <option value="duvida">Envelope Coex</option>
+        <option value="suporte">Envelope Eco</option>
+        <option value="suporte">Envelope Bolha</option>
+
+    </select>
+    <textarea placeholder="Mensagem adicional"></textarea>
+    <div class="captcha">
+                <div class="box"></div>
+                <span>Não sou um robô</span>
+            </div>
+
+            <button class="btn-submit">ENTRE EM CONTATO</button>
+</form>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
