@@ -1,6 +1,5 @@
 @echo off
-cd /d L:\PROJETOS DEV\Matheus
 git add .
-git commit -m "minha parte-front"
+git commit -m "minhas alterações"
 git push origin main
 pause
