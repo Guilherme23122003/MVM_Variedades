@@ -1,5 +1,6 @@
-@echo offcd /d "%~dp0"
+@echo off
+cd /d L:\PROJETOS DEV\Matheus
 git add .
-git commit -m "Atualização automática em %date% %time%"
+git commit -m "minha parte-front"
 git push origin main
 pause
