@@ -1,13 +1,14 @@
 @echo off
+echo Indo para o repositorio...
+cd /d "%~dp0MVM_Variedades"
+
 echo Adicionando arquivos...
 git add .
 
-echo.
 echo Criando commit...
-git commit -m "Atualização automática"
+git commit -m "att"
 
-echo.
-echo Enviando para a branch master...
+echo Enviando para a master...
 git push origin master
 
 echo.
