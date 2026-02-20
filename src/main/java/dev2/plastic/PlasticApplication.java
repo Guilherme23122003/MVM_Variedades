@@ -9,5 +9,4 @@ public class PlasticApplication {
     public static void main(String[] args) {
         SpringApplication.run(PlasticApplication.class, args);
     }
-
 }
