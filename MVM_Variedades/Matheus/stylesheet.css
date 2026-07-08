@@ -1,0 +1,183 @@
+/* FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #0a0a0a, #050505);
+  color: #fff;
+  padding-top: 80px;
+}
+
+/* NAVBAR */
+.navbar {
+  backdrop-filter: blur(15px);
+  background: rgba(0, 0, 0, 0.65) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  z-index: 1000;
+}
+
+.navbar .nav-link {
+  color: #aaa;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+  color: #00d4ff;
+}
+
+/* HERO */
+h1 {
+  font-weight: 700;
+  font-size: 3rem;
+  background: linear-gradient(90deg, #00d4ff, #6a00ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h5 {
+  color: #00d4ff;
+}
+
+.lead {
+  color: #aaa;
+}
+
+/* ========================= */
+/* CARDS (CORRIGIDO DEFINITIVO)
+/* ========================= */
+
+.card {
+  background: linear-gradient(145deg, #111, #1a1a1a);
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.05);
+  overflow: hidden;
+
+  position: relative;
+  z-index: 1;
+
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.7);
+  z-index: 10;
+}
+
+/* 🔥 CORREÇÃO DO CLIQUE (ESSENCIAL) */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(0,212,255,0.15), transparent);
+  opacity: 0;
+  transition: 0.4s;
+
+  pointer-events: none; /* 🔥 ISSO RESOLVE O PROBLEMA */
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+/* IMAGEM */
+.card img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  filter: brightness(0.85);
+  transition: 0.4s;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+  filter: brightness(1);
+}
+
+/* BOTÕES */
+.btn {
+  border-radius: 50px !important;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-outline-light {
+  border: 1px solid #00d4ff;
+  color: #00d4ff;
+}
+
+.btn-outline-light:hover {
+  background: #00d4ff;
+  color: #000;
+  box-shadow: 0 0 20px #00d4ff;
+}
+
+/* EXPLICAÇÃO */ 
+  .explicacao { 
+    background: rgba(20, 20, 20, 0.8); 
+    backdrop-filter: blur(10px); 
+    border-radius: 15px; 
+    padding: 25px; 
+    transition: 0.3s; 
+    border: 1px solid rgba(255,255,255,0.05); }
+
+/* FORM */
+form {
+  background: rgba(10, 10, 10, 0.9);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.05);
+  padding: 20px;
+}
+
+/* INPUTS */
+.form-control {
+  background: #0d0d0d;
+  border: 1px solid #222;
+  color: #fff;
+  border-radius: 10px;
+}
+
+.form-control:focus {
+  border-color: #00d4ff;
+  box-shadow: 0 0 10px rgba(0,212,255,0.5);
+  background: #0d0d0d;
+  color: #fff;
+}
+
+/* BOTÃO ENVIAR */
+form button {
+  background: linear-gradient(45deg, #00d4ff, #6a00ff);
+  border: none;
+  transition: 0.3s;
+}
+
+form button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(106,0,255,0.6);
+}
+
+/* SCROLL */
+html {
+  scroll-behavior: smooth;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .card img {
+    height: 160px;
+  }
+}
